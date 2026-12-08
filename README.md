@@ -410,3 +410,61 @@ kustomize build | kubectl apply -f -
 ## License
 
 [License](LICENSE.md)
+
+
+
+## Project Submission Evidence
+
+### CI/CD Workflow Results
+
+All four GitHub Actions workflows have been successfully implemented and executed.
+
+| Workflow | Status |
+|---|---|
+| Backend Continuous Integration | Passed |
+| Backend Continuous Deployment | Passed |
+| Frontend Continuous Integration | Passed |
+| Frontend Continuous Deployment | Passed |
+
+### Application URLs
+
+- Frontend: http://a2418a36be2d54f649ea65193a34a0da-251897742.us-east-1.elb.amazonaws.com
+- Backend: http://a6f7e32cee5b142f391cb866d458b4cc-1391646957.us-east-1.elb.amazonaws.com/movies
+
+### Screenshots
+
+#### Backend Continuous Integration
+![Backend CI](evidence/backend-ci.yaml.webp)
+
+#### Backend Continuous Deployment
+![Backend CD](evidence/backend-cd.yaml.webp)
+
+#### Frontend Continuous Integration
+![Frontend CI](evidence/frontend-ci.yaml.webp)
+
+#### Frontend Continuous Deployment
+![Frontend CD](evidence/frontend-cd.yaml.webp)
+
+#### Backend API Output
+![Backend API](evidence/backend-api.webp)
+
+#### Frontend Application Output
+![Frontend Application](evidence/frontend-api.webp)
+
+### Technologies Used
+
+- GitHub Actions
+- Docker
+- Terraform
+- Amazon ECR
+- Amazon EKS
+- Kubernetes
+- Kustomize
+- Python
+- React
+
+### Conclusion
+
+All linting, testing, building and deployment steps have passed successfully. Both frontend and backend applications were deployed and validated on AWS.
+
+Screenshots are provided as permanent evidence because the temporary AWS lab URLs may become unavailable after resource cleanup.
